@@ -4,13 +4,13 @@ okf_version: "0.2"
 
 # venusian/probe Knowledge Bundle
 
-Package knowledge for `venusian/probe` (PsySH REPL for Venusian apps, v0.11.0). Successor of `scrapyard-io/wrench`.
+Package knowledge for `venusian/probe` (PsySH REPL for Venusian apps, v0.12.0). Successor of `scrapyard-io/wrench`.
 Read this index first; open only the concepts needed for the task.
 
 **Trust rule:** Prefer `status: stable`. Treat `deprecated` as historical only. Concepts below are `draft` until a human verifies the 0.10 port.
 **Placement:** Package-root `.okf/` only — not under `src/`.
 **Scope:** This companion package only. Voyager domain rules live in `venusian/framework` OKF.
-**Version note:** Claims track **0.11.0** (`venusian-voyager/*` splits, `FrameworkCore`, `$this->app`, Computer binary `probe`, casters, pcntl default).
+**Version note:** Claims track **0.12.0** (`venusian-voyager/*` splits, `FrameworkCore`, `$this->app`, Computer binary `probe`, casters, pcntl default).
 
 # Orientation
 

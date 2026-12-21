@@ -2,6 +2,15 @@
 
 All notable changes to `venusian/probe` (successor of `scrapyard-io/wrench`) are documented in this file.
 
+## [0.12.0] — 2026-12-21
+
+Companion release aligned with `venusian/framework` **0.12**.
+
+### Compatibility
+
+- Require `venusian-voyager/console`, `venusian-voyager/contracts`, and `venusian-voyager/nuts-and-bolts` at `^0.12.0`.
+- Develop against Pest 5, as the framework does.
+
 ## [0.11.0] — 2026-10-28
 
 Companion release aligned with `venusian/framework` **0.11**.
